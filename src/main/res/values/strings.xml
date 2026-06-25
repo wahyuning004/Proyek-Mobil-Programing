@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">KRL CoPilot</string>
+    <string name="app_tagline">Teman Perjalanan Komuter</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_weather">Cuaca</string>
+    <string name="nav_alarm">Alarm</string>
+    <string name="nav_sensor">Peron</string>
+    <string name="nav_panic">SOS</string>
+    <string name="nav_route">Rute</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Feature 1 - Weather -->
+    <string name="weather_title">Pantau Cuaca Stasiun</string>
+    <string name="weather_subtitle">Cek kondisi cuaca di stasiun tujuan Anda</string>
+    <string name="weather_search_hint">Cari stasiun tujuan…</string>
+    <string name="weather_detect_location">Deteksi Lokasi Saya</string>
+    <string name="weather_loading">Memuat data cuaca…</string>
+    <string name="weather_error">Gagal memuat cuaca. Periksa koneksi internet.</string>
+    <string name="weather_feels_like">Terasa seperti</string>
+    <string name="weather_humidity">Kelembapan</string>
+    <string name="weather_wind">Angin</string>
+    <string name="weather_advice_rain">Bawalah payung! Hujan di stasiun tujuan.</string>
+    <string name="weather_advice_clear">Cuaca cerah! Perjalanan menyenangkan.</string>
+    <string name="weather_advice_cloud">Berawan. Siapkan payung jaga-jaga.</string>
+
+    <!-- Feature 2 - Alarm -->
+    <string name="alarm_title">Alarm Stasiun Transit</string>
+    <string name="alarm_subtitle">Jangan terlewat stasiun Anda!</string>
+    <string name="alarm_station_hint">Pilih stasiun tujuan/transit</string>
+    <string name="alarm_set">Set Alarm</string>
+    <string name="alarm_cancel">Batalkan Alarm</string>
+    <string name="alarm_active">Alarm Aktif</string>
+    <string name="alarm_notification_title">⚠️ Alarm KRL CoPilot</string>
+    <string name="alarm_notification_text">Anda akan segera tiba di stasiun tujuan!</string>
+    <string name="alarm_channel_name">Alarm Stasiun</string>
+    <string name="alarm_channel_desc">Notifikasi alarm pengingat stasiun transit</string>
+
+    <!-- Feature 3 - Platform Safe -->
+    <string name="platform_title">Sensor Aman Peron</string>
+    <string name="platform_subtitle">Deteksi rintangan dan jaga jarak aman</string>
+    <string name="platform_start">Aktifkan Sensor</string>
+    <string name="platform_stop">Nonaktifkan Sensor</string>
+    <string name="platform_safe">Jalur Aman</string>
+    <string name="platform_warning">⚠️ Rintangan Terdeteksi!</string>
+    <string name="platform_distance">Jarak Objek</string>
+
+    <!-- Feature 4 - Panic / SOS -->
+    <string name="panic_title">SOS Darurat Gerbong</string>
+    <string name="panic_subtitle">Goyang HP keras untuk memicu SOS</string>
+    <string name="panic_armed">Mode Siaga Aktif — Goyangkan HP!</string>
+    <string name="panic_disarmed">Mode Siaga Nonaktif</string>
+    <string name="panic_triggered">🆘 MODE DARURAT AKTIF!</string>
+    <string name="panic_activate">Aktifkan Siaga SOS</string>
+    <string name="panic_deactivate">Nonaktifkan Siaga</string>
+    <string name="panic_cancel_sos">Batalkan SOS</string>
+    <string name="panic_contacts">Kontak Darurat</string>
+    <string name="panic_call_center">Call Center KCI: 021-121</string>
+
+    <!-- Feature 5 - Route Notes -->
+    <string name="route_title">Catatan Rute Perjalanan</string>
+    <string name="route_subtitle">Simpan dan bagikan rute KRL Anda</string>
+    <string name="route_add_hint">Tulis catatan rute (contoh: Bekasi → Manggarai → Sudirman)</string>
+    <string name="route_save">Simpan Rute</string>
+    <string name="route_share">Bagikan Rute</string>
+    <string name="route_delete">Hapus</string>
+    <string name="route_empty">Belum ada catatan rute. Tambahkan rute pertama Anda!</string>
+    <string name="route_saved_success">Rute berhasil disimpan!</string>
+    <string name="route_deleted">Rute dihapus.</string>
+
+    <!-- Profile / Preferences -->
+    <string name="profile_title">Profil Pengguna</string>
+    <string name="profile_name_hint">Nama Lengkap</string>
+    <string name="profile_card_hint">ID Kartu Multi Trip (KMT)</string>
+    <string name="profile_mode_normal">Mode Normal</string>
+    <string name="profile_mode_disability">Mode Difabel</string>
+    <string name="profile_save">Simpan Profil</string>
+    <string name="profile_saved">Profil berhasil disimpan!</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="back">Kembali</string>
+    <string name="loading">Memuat…</string>
+    <string name="error">Terjadi kesalahan</string>
+    <string name="permission_denied">Izin ditolak. Aktifkan di Pengaturan.</string>
+    <string name="no_sensor">Sensor tidak tersedia di perangkat ini.</string>
+</resources>

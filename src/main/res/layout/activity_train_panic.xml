@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/bg_gradient_primary"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:navigationIconTint="@color/white">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📞  Kontak Darurat"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Emergency Contacts -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📞 Kontak Darurat"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginBottom="4dp" />
+
+                <!-- Family Emergency Number (from profile) -->
+                <TextView
+                    android:id="@+id/tv_emergency_num"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📞 Kontak Darurat: -"
+                    android:textSize="13sp"
+                    android:textColor="@color/danger"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_input" android:padding="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="👨‍👩‍👧 Keluarga / Orang Tua"
+                        android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                    <Button android:id="@+id/btn_call_family" android:layout_width="wrap_content"
+                        android:layout_height="40dp" android:text="📞 Hubungi"
+                        android:textSize="12sp" style="@style/ButtonPrimary"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_input" android:padding="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="🚨 Call Center KCI"
+                        android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                    <Button android:id="@+id/btn_call_kci" android:layout_width="120dp"
+                        android:layout_height="48dp" android:text="021-121"
+                        android:textColor="@color/white" android:backgroundTint="@color/danger"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_input" android:padding="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="🏥 Pos Kesehatan"
+                        android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                    <Button android:id="@+id/btn_call_health" android:layout_width="120dp"
+                        android:layout_height="48dp" android:text="119"
+                        android:textColor="@color/white" android:backgroundTint="@color/danger"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:background="@drawable/bg_input" android:padding="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="👮 Polisi / Keamanan"
+                        android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                    <Button android:id="@+id/btn_call_police" android:layout_width="120dp"
+                        android:layout_height="48dp" android:text="110"
+                        android:textColor="@color/white" android:backgroundTint="@color/danger"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:background="@drawable/bg_input" android:padding="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="💬 Kirim Lokasi via WA"
+                        android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                    <Button android:id="@+id/btn_wa_sos" android:layout_width="120dp"
+                        android:layout_height="48dp" android:text="Kirim SOS"
+                        android:textColor="@color/white" android:backgroundTint="#25D366"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+                <!-- COPYRIGHT -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="© Eka Wahyuning Tiyasa - 231011400032"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"
+                    android:gravity="center"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="16dp" />
+
+            </LinearLayout>
+        </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_card"
+        app:itemIconTint="@color/bottom_nav_color"
+        app:itemTextColor="@color/bottom_nav_color"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="labeled" />
+
+</LinearLayout>

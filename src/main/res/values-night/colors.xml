@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="accent">#FF6F00</color>
+    <color name="accent_light">#FFB300</color>
+
+    <!-- Backgrounds (Dark) -->
+    <color name="bg_main">#0A0E1A</color>
+    <color name="bg_card">#111827</color>
+    <color name="bg_card2">#1A2235</color>
+    <color name="bg_surface">#1E2D45</color>
+    <color name="bg_surface2">#243352</color>
+
+    <!-- Text (Dark) -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_hint">#546E7A</color>
+    <color name="text_accent">#FFB300</color>
+
+    <!-- Feature Colors -->
+    <color name="weather_color">#29B6F6</color>
+    <color name="alarm_color">#7E57C2</color>
+    <color name="platform_color">#26A69A</color>
+    <color name="panic_color">#EF5350</color>
+    <color name="route_color">#66BB6A</color>
+
+    <!-- Status -->
+    <color name="success">#43A047</color>
+    <color name="warning">#FB8C00</color>
+    <color name="danger">#E53935</color>
+    <color name="info">#039BE5</color>
+
+    <!-- Disability Mode -->
+    <color name="disability_bg">#000000</color>
+    <color name="disability_text">#FFFF00</color>
+    <color name="disability_accent">#FF6600</color>
+    <color name="disability_surface">#1A1A00</color>
+
+    <!-- Misc -->
+    <color name="divider">#263040</color>
+    <color name="overlay">#80000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="card_border">#1E3A5F</color>
+</resources>

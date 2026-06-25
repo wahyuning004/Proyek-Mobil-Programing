@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/bg_gradient_primary">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🗺️  Peta Rute KRL"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- KALKULATOR RUTE -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🧭 Kalkulator Perjalanan"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Stasiun Awal"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="4dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_origin"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Stasiun Tujuan"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="4dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_dest"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_input"
+                    android:layout_marginBottom="16dp" />
+
+                <Button
+                    android:id="@+id/btn_calculate"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Hitung Estimasi"
+                    style="@style/ButtonPrimary" />
+
+                <!-- Result Card -->
+                <LinearLayout
+                    android:id="@+id/layout_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_input"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="📍 Jarak"
+                            android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                        <TextView android:id="@+id/tv_result_dist"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="-- km" android:textColor="@color/text_primary"
+                            android:textStyle="bold" android:textSize="14sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="⏱️ Estimasi Waktu"
+                            android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                        <TextView android:id="@+id/tv_result_time"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="-- menit" android:textColor="@color/accent"
+                            android:textStyle="bold" android:textSize="14sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="💰 Harga Tiket"
+                            android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                        <TextView android:id="@+id/tv_result_price"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Rp --" android:textColor="@color/success"
+                            android:textStyle="bold" android:textSize="14sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- RED LINE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔴  Red Line (Bogor / Ciawi)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/danger"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:baselineAligned="false"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Jakarta Kota \n↓ Gambir \n↓ Juanda \n↓ Gondangdia \n↓ Cikini \n↓ Manggarai \n↓ Tebet \n↓ Cawang \n↓ Duren Kalibata \n↓ Ps. Minggu Baru"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:lineSpacingMultiplier="1.5" android:textStyle="bold" />
+                    
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Pasar Minggu \n↓ Tanjung Barat \n↓ Lenteng Agung \n↓ Univ. Indonesia \n↓ Pondok Cina \n↓ Depok Baru \n↓ Depok \n↓ Citayam \n↓ Bojong Gede \n↓ Bogor"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:lineSpacingMultiplier="1.5" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- BLUE LINE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔵  Blue Line (Cikarang / Bekasi)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/accent"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:baselineAligned="false"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Jakarta Kota \n↓ Rajawali \n↓ Kemayoran \n↓ Pasar Senen \n↓ Gang Sentiong \n↓ Kramat \n↓ Pondok Jati \n↓ Jatinegara \n↓ Klender"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:lineSpacingMultiplier="1.5" android:textStyle="bold" />
+
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Buaran \n↓ Klender Baru \n↓ Cakung \n↓ Kranji \n↓ Bekasi \n↓ Bekasi Timur \n↓ Tambun \n↓ Cibitung \n↓ Cikarang"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:lineSpacingMultiplier="1.5" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- GREEN LINE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🟢  Green Line (Rangkasbitung)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/success"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:baselineAligned="false"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Tanah Abang \n↓ Palmerah \n↓ Kebayoran \n↓ Pondok Ranji \n↓ Jurang Mangu \n↓ Sudimara \n↓ Rawa Buntu \n↓ Serpong \n↓ Cisauk \n↓ Cicayur"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:lineSpacingMultiplier="1.5" android:textStyle="bold" />
+
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Parungpanjang \n↓ Cilejit \n↓ Daru \n↓ Tigaraksa \n↓ Cikoya \n↓ Tenjo \n↓ Maja \n↓ Citeras \n↓ Rangkasbitung"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:lineSpacingMultiplier="1.5" android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© Eka Wahyuning Tiyasa - 231011400032"
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_card"
+        app:itemIconTint="@color/bottom_nav_color"
+        app:itemTextColor="@color/bottom_nav_color"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="labeled" />
+
+</LinearLayout>
